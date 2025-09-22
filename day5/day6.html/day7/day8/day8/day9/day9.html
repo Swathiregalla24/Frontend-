@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: 200px 100px 100px;
+            grid-template-rows: 100px 200px 100px;
+            gap:20x;
+        }
+        .child{
+            background-color:pink;
+            display: grid;
+            place-items: center;
+        }
+        .child1{
+            grid-column: 1/3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="child child1">dkgol</div>
+    <div class="child">dkgol</div>
+    <div class="child">dkgol</div>
+    <div class="child">uilfhg</div>
+    </div>
+</body>
+</html>
